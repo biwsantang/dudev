@@ -1,0 +1,75 @@
+name: Dudev
+options:
+  bundleIdPrefix: com.biwsantang.dudev
+  deploymentTarget:
+    macOS: "14.0"
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+schemes:
+  DudevMac:
+    build:
+      targets:
+        DudevMac: all
+    run:
+      config: Debug
+  DudeviOS:
+    build:
+      targets:
+        DudeviOS: all
+    run:
+      config: Debug
+
+packages:
+  DudevShared:
+    path: DudevShared
+  Hummingbird:
+    url: https://github.com/hummingbird-project/hummingbird.git
+    from: "2.0.0"
+
+targets:
+  DudevMac:
+    type: application
+    platform: macOS
+    sources:
+      - DudevMac
+    dependencies:
+      - package: DudevShared
+      - package: Hummingbird
+        product: Hummingbird
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.biwsantang.dudev.mac
+        INFOPLIST_FILE: DudevMac/Info.plist
+        PRODUCT_NAME: DuDev
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_VERSION: "6.0"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        CODE_SIGN_IDENTITY: "Apple Development"
+        DEVELOPMENT_TEAM: R5Y788799U
+        GENERATE_INFOPLIST_FILE: false
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+  DudeviOS:
+    type: application
+    platform: iOS
+    sources:
+      - DudeviOS
+    dependencies:
+      - package: DudevShared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.biwsantang.dudev.ios
+        INFOPLIST_FILE: DudeviOS/Info.plist
+        CODE_SIGN_ENTITLEMENTS: DudeviOS/DudeviOS.entitlements
+        PRODUCT_NAME: DuDev
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_VERSION: "6.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        CODE_SIGN_IDENTITY: "Apple Development"
+        DEVELOPMENT_TEAM: R5Y788799U
+        GENERATE_INFOPLIST_FILE: false
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

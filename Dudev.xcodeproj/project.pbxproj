@@ -1,0 +1,560 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09E02587FDD72851D87E4507 /* Hummingbird in Frameworks */ = {isa = PBXBuildFile; productRef = 93C73040DD7BD89929788750 /* Hummingbird */; };
+		0B06214091B00318FCFE00C3 /* DudevShared in Frameworks */ = {isa = PBXBuildFile; productRef = 0BDF2574194A0AAB6F187E81 /* DudevShared */; };
+		1CD57F9D05E639E08FA3912B /* OTLPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1152655CE383C5E7B9B44EA9 /* OTLPServer.swift */; };
+		33F31676E141BA2CB93EBC2D /* DudevShared in Frameworks */ = {isa = PBXBuildFile; productRef = CF9D8E7DB2911F675F102B55 /* DudevShared */; };
+		4A50E28DBD8383E5A257AC67 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5E231C8C6FA0C5CD3D9B3ED /* SettingsView.swift */; };
+		543881CB47A011E82292195C /* PushHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6D7CA262D614357480E98CE /* PushHandler.swift */; };
+		5BA8DC9C0763F5EBD922312E /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC2B35EF4385CBFB43AF9FE /* StatusBadge.swift */; };
+		A69AF23A63661CF95A0B679C /* DudeviOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2998586B2CCFE50F1F5C6316 /* DudeviOSApp.swift */; };
+		BA2365E3A9FB7BBB32C26423 /* AgentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E94AEA03C9C6391F00A81EDF /* AgentDetailView.swift */; };
+		C17973EA244741E73384A6D9 /* AgentListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 680A6D2CE675FBCD7E141BA3 /* AgentListView.swift */; };
+		C3E885B8CBFC8F8B9B483C27 /* OTLPModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58F9E8CCB58815DAF8A6A2F /* OTLPModels.swift */; };
+		C89EE5A93FFA5B2FAD0452F5 /* StatusIconProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F7B13308CE29E548717EFA5 /* StatusIconProvider.swift */; };
+		CB74F18B97DE23D2431A59C7 /* DudevMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AC9140C204A9883BD89CF31 /* DudevMacApp.swift */; };
+		D3A322D5218E549205F5A9C2 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56EAA0947ABB864F28CB1696 /* MenuBarView.swift */; };
+		D970DC5E3FBAB089E64D1852 /* EventRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2EAC71B88CC64938753DAC3 /* EventRouter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1152655CE383C5E7B9B44EA9 /* OTLPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTLPServer.swift; sourceTree = "<group>"; };
+		2998586B2CCFE50F1F5C6316 /* DudeviOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DudeviOSApp.swift; sourceTree = "<group>"; };
+		2EC2B35EF4385CBFB43AF9FE /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		568B2FF4BD034D328F4A9646 /* DudevShared */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DudevShared; path = DudevShared; sourceTree = SOURCE_ROOT; };
+		56EAA0947ABB864F28CB1696 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		5F7B13308CE29E548717EFA5 /* StatusIconProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusIconProvider.swift; sourceTree = "<group>"; };
+		60E77AB3EEA20FF44FEB78BA /* DudeviOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DudeviOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		680A6D2CE675FBCD7E141BA3 /* AgentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentListView.swift; sourceTree = "<group>"; };
+		84729D988698FBDA995CC789 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8AC9140C204A9883BD89CF31 /* DudevMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DudevMacApp.swift; sourceTree = "<group>"; };
+		8E7F89A43A7C44D528EAD408 /* DudeviOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DudeviOS.entitlements; sourceTree = "<group>"; };
+		9AEC4E39921402CF6E929940 /* DudevMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DudevMac.entitlements; sourceTree = "<group>"; };
+		AB3DAAFD7BFB7CEDBDD32EA9 /* DudevMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DudevMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B58F9E8CCB58815DAF8A6A2F /* OTLPModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTLPModels.swift; sourceTree = "<group>"; };
+		B5E231C8C6FA0C5CD3D9B3ED /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B6D7CA262D614357480E98CE /* PushHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushHandler.swift; sourceTree = "<group>"; };
+		C2EAC71B88CC64938753DAC3 /* EventRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventRouter.swift; sourceTree = "<group>"; };
+		E94AEA03C9C6391F00A81EDF /* AgentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentDetailView.swift; sourceTree = "<group>"; };
+		FD83BBDBA239AECFA3FBD98B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		20594172260ECA13A321C57A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0B06214091B00318FCFE00C3 /* DudevShared in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1750986CC76EC348AF99D02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33F31676E141BA2CB93EBC2D /* DudevShared in Frameworks */,
+				09E02587FDD72851D87E4507 /* Hummingbird in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		23136AC01DDC90C86D31D9A7 = {
+			isa = PBXGroup;
+			children = (
+				9BEF475D6792D89EFC81BEEF /* DudeviOS */,
+				E8666EAA4562330DEA649C8F /* DudevMac */,
+				405F03F9EB4377A65A57D9E2 /* Packages */,
+				2A43852A0A64EEFA73F3A906 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2A43852A0A64EEFA73F3A906 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				60E77AB3EEA20FF44FEB78BA /* DudeviOS.app */,
+				AB3DAAFD7BFB7CEDBDD32EA9 /* DudevMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2F9FEBA61991094DF0D19E07 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E94AEA03C9C6391F00A81EDF /* AgentDetailView.swift */,
+				680A6D2CE675FBCD7E141BA3 /* AgentListView.swift */,
+				2EC2B35EF4385CBFB43AF9FE /* StatusBadge.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		405F03F9EB4377A65A57D9E2 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				568B2FF4BD034D328F4A9646 /* DudevShared */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		9BEF475D6792D89EFC81BEEF /* DudeviOS */ = {
+			isa = PBXGroup;
+			children = (
+				F177A764B697FFF659691EB5 /* Notifications */,
+				2F9FEBA61991094DF0D19E07 /* Views */,
+				8E7F89A43A7C44D528EAD408 /* DudeviOS.entitlements */,
+				2998586B2CCFE50F1F5C6316 /* DudeviOSApp.swift */,
+				84729D988698FBDA995CC789 /* Info.plist */,
+			);
+			path = DudeviOS;
+			sourceTree = "<group>";
+		};
+		A39BD2622862EF63E679E872 /* Server */ = {
+			isa = PBXGroup;
+			children = (
+				C2EAC71B88CC64938753DAC3 /* EventRouter.swift */,
+				B58F9E8CCB58815DAF8A6A2F /* OTLPModels.swift */,
+				1152655CE383C5E7B9B44EA9 /* OTLPServer.swift */,
+			);
+			path = Server;
+			sourceTree = "<group>";
+		};
+		AD28D5757DFC28D87004F2FD /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B5E231C8C6FA0C5CD3D9B3ED /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D50756DE3DF8EBB85C94B9CD /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				56EAA0947ABB864F28CB1696 /* MenuBarView.swift */,
+				5F7B13308CE29E548717EFA5 /* StatusIconProvider.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		E8666EAA4562330DEA649C8F /* DudevMac */ = {
+			isa = PBXGroup;
+			children = (
+				D50756DE3DF8EBB85C94B9CD /* MenuBar */,
+				A39BD2622862EF63E679E872 /* Server */,
+				AD28D5757DFC28D87004F2FD /* Settings */,
+				9AEC4E39921402CF6E929940 /* DudevMac.entitlements */,
+				8AC9140C204A9883BD89CF31 /* DudevMacApp.swift */,
+				FD83BBDBA239AECFA3FBD98B /* Info.plist */,
+			);
+			path = DudevMac;
+			sourceTree = "<group>";
+		};
+		F177A764B697FFF659691EB5 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				B6D7CA262D614357480E98CE /* PushHandler.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D02EC2A770BC2D450893401C /* DudeviOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C895461ACB9F03D984F8486 /* Build configuration list for PBXNativeTarget "DudeviOS" */;
+			buildPhases = (
+				93529ABDED58CCB4BD955483 /* Sources */,
+				20594172260ECA13A321C57A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DudeviOS;
+			packageProductDependencies = (
+				0BDF2574194A0AAB6F187E81 /* DudevShared */,
+			);
+			productName = DudeviOS;
+			productReference = 60E77AB3EEA20FF44FEB78BA /* DudeviOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EA56C27AA281F34B9EFD3A94 /* DudevMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 610437F770E206358B3AFD14 /* Build configuration list for PBXNativeTarget "DudevMac" */;
+			buildPhases = (
+				110E2D61973B6485F42C7D63 /* Sources */,
+				C1750986CC76EC348AF99D02 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DudevMac;
+			packageProductDependencies = (
+				CF9D8E7DB2911F675F102B55 /* DudevShared */,
+				93C73040DD7BD89929788750 /* Hummingbird */,
+			);
+			productName = DudevMac;
+			productReference = AB3DAAFD7BFB7CEDBDD32EA9 /* DudevMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C6317EBE984302ABF40FCE6B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D02EC2A770BC2D450893401C = {
+						DevelopmentTeam = R5Y788799U;
+					};
+					EA56C27AA281F34B9EFD3A94 = {
+						DevelopmentTeam = R5Y788799U;
+					};
+				};
+			};
+			buildConfigurationList = 1CFE12AF7E2309F56A143A5C /* Build configuration list for PBXProject "Dudev" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 23136AC01DDC90C86D31D9A7;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				133594D47C3CBD54D5D9FCBD /* XCRemoteSwiftPackageReference "hummingbird" */,
+				3C595044F8247AFA2E3D5DE6 /* XCLocalSwiftPackageReference "DudevShared" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EA56C27AA281F34B9EFD3A94 /* DudevMac */,
+				D02EC2A770BC2D450893401C /* DudeviOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		110E2D61973B6485F42C7D63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB74F18B97DE23D2431A59C7 /* DudevMacApp.swift in Sources */,
+				D970DC5E3FBAB089E64D1852 /* EventRouter.swift in Sources */,
+				D3A322D5218E549205F5A9C2 /* MenuBarView.swift in Sources */,
+				C3E885B8CBFC8F8B9B483C27 /* OTLPModels.swift in Sources */,
+				1CD57F9D05E639E08FA3912B /* OTLPServer.swift in Sources */,
+				4A50E28DBD8383E5A257AC67 /* SettingsView.swift in Sources */,
+				C89EE5A93FFA5B2FAD0452F5 /* StatusIconProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		93529ABDED58CCB4BD955483 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA2365E3A9FB7BBB32C26423 /* AgentDetailView.swift in Sources */,
+				C17973EA244741E73384A6D9 /* AgentListView.swift in Sources */,
+				A69AF23A63661CF95A0B679C /* DudeviOSApp.swift in Sources */,
+				543881CB47A011E82292195C /* PushHandler.swift in Sources */,
+				5BA8DC9C0763F5EBD922312E /* StatusBadge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1B68E5A851A1079F73E9C25F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R5Y788799U;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DudevMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.biwsantang.dudev.mac;
+				PRODUCT_NAME = DuDev;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		308954882F70CF016D2ECDEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DudeviOS/DudeviOS.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R5Y788799U;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DudeviOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.biwsantang.dudev.ios;
+				PRODUCT_NAME = DuDev;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		879D34F5F955587A9BF8098A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8E947BB1D18D14EC781F8BB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R5Y788799U;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DudevMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.biwsantang.dudev.mac;
+				PRODUCT_NAME = DuDev;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B18F3FF97D3F05B1EF985171 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BAA2A0D68E6265AF99D158CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DudeviOS/DudeviOS.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R5Y788799U;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DudeviOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.biwsantang.dudev.ios;
+				PRODUCT_NAME = DuDev;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1CFE12AF7E2309F56A143A5C /* Build configuration list for PBXProject "Dudev" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				879D34F5F955587A9BF8098A /* Debug */,
+				B18F3FF97D3F05B1EF985171 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5C895461ACB9F03D984F8486 /* Build configuration list for PBXNativeTarget "DudeviOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				308954882F70CF016D2ECDEC /* Debug */,
+				BAA2A0D68E6265AF99D158CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		610437F770E206358B3AFD14 /* Build configuration list for PBXNativeTarget "DudevMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E947BB1D18D14EC781F8BB3 /* Debug */,
+				1B68E5A851A1079F73E9C25F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3C595044F8247AFA2E3D5DE6 /* XCLocalSwiftPackageReference "DudevShared" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = DudevShared;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		133594D47C3CBD54D5D9FCBD /* XCRemoteSwiftPackageReference "hummingbird" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hummingbird-project/hummingbird.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0BDF2574194A0AAB6F187E81 /* DudevShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DudevShared;
+		};
+		93C73040DD7BD89929788750 /* Hummingbird */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 133594D47C3CBD54D5D9FCBD /* XCRemoteSwiftPackageReference "hummingbird" */;
+			productName = Hummingbird;
+		};
+		CF9D8E7DB2911F675F102B55 /* DudevShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DudevShared;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C6317EBE984302ABF40FCE6B /* Project object */;
+}
